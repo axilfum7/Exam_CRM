@@ -26,7 +26,7 @@ const DashboardRoute = () => {
         { id: 12, path: PATH.rooms, element: <Rooms /> },
         { id: 13, path: PATH.roomsCreate, element: <RoomsCrud /> },
         { id: 14, path: PATH.roomsMore, element: <RoomsMore /> },
-        { id: 15, path: PATH.teachers, element: <Teachers /> },
+        { id: 15, path: PATH.teachers, element: <Teachers title="Ustozlar" /> },
         { id: 16, path: PATH.teachersCreate, element: <TeachersCrud /> },
         { id: 17, path: PATH.teachersMore, element: <TeachersMore /> },
         { id: 18, path: PATH.students, element: <Students /> },

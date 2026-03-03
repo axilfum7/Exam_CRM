@@ -4,7 +4,8 @@ export const QueryPATH = {
     stacksMore:"stacks-more",
     groups:"groups",
     groupsMore:"groups-more",
-    teachers:"teachers"
+    teachers:"teachers",
+    teachersMore:"teachers-more"
 }
 
 export default QueryPATH
