@@ -21,7 +21,7 @@ const Teachers: FC<TeacherType> = ({ title, stackPropId }) => {
     { title: "Familiya", dataIndex: "lastName" },
     { title: "Telefon", dataIndex: "phone" },
     { title: "Yo'nalish", dataIndex: "stackName" },
-    { title: "Ustoz haqida", dataIndex: "action" },
+    { title: "batafsil", dataIndex: "action" },
   ]
 
   function returnFn(value: any) {
